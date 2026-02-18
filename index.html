@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f4f1ed;
+    color:#7A5C61;
+    text-align:center;
+}
+
+.section {
+    padding:60px 25px;
+    display:none;
+    animation: fade 0.8s ease-in-out;
+}
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+  h2 {
+    color: #8D6E63 !important;
+}
+
+.active {
+    display:block;
+}
+
+.foto-container {
+   display: flex;
+   justify-content: center;
+   gap: 15px;
+   margin-top: 20px;
+}
+
+.foto-container img {
+   width: 150px;
+   border-radius: 15px;
+   box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+   transition: 0.3s;
+}
+
+.foto-container img:hover {
+   transform: scale(1.05);
+}
+
+button {
+    background-color: #8D6E63;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.15);
+    background-color: #A1887F;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    background:#d8cfc4;
+    color:#444;
+    margin-top:25px;
+    font-size:14px;
+}
+
+.gallery {
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+    margin-top:20px;
+}
+
+.gallery img {
+    width:100%;
+    border-radius:15px;
+}
+
+@keyframes fade {
+    from {opacity:0; transform:translateY(20px);}
+    to {opacity:1; transform:translateY(0);}
+}
+
+.ending {
+    font-size: 28px;
+    margin-top: 40px;
+    animation: pop 1s ease;
+}
+
+.ending-text {
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+#slide8 {
+    background: linear-gradient(to bottom, #F8EDEB, #E8CFC1);
+    color: #5D4037;
+}
+
+#slide8 h2 {
+    text-shadow: 0 0 15px rgba(255,255,255,0.4);
+}
+
+@keyframes cinematic {
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#slide8 {
+    animation: cinematic 1.5s ease;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="section active" id="slide1">
+    <h2>happy born day</h2>
+    <p>something small for someone special</p>
+    <button onclick="next(1)">Open</button>
+</div>
+
+<div class="section" id="slide2">
+    <h2>💌 a letter</h2>
+    <p style="white-space:pre-line; max-width:320px; margin:auto; line-height:1.7;">
+    
+haii
+happy birthday to my gorgeousaurus 🐰
+finally it's your day!!!
+today you are one year older
+wish u all the best
+may happiness bloom in your heart all year long
+may ur every wish come true stay healty!!!
+even when the world doesn't clap for u, i will n even without trophy, i'll always come running to you just to tell you how proud i am, even of the simpliest little things you achieve
+you will always be my favorite. 🌻
+thank you for being such a beautiful soul in my life.
+
+
+    </p>
+    <button onclick="next(2)">Next</button>
+</div>
+
+<div class="section" id="slide3">
+    <h2>🌻 about you</h2>
+    <p style="white-space:pre-line; max-width:320px; margin:auto; line-height:1.7;">
+    
+you have the softest heart.
+you care more than you show.
+you try even when you’re tired.
+you shine like a star in everything you do
+kamu bahkan bisa ngalahin terang nya bintang saat dimalam hari.. hehehe
+selain itu kamu juga cerah, positive vibes kaya sunflower.
+i hope you never lose that quiet strength in you.
+
+
+    </p>
+    <button onclick="next(3)">Next</button>
+</div>
+
+<div class="section" id="slide4">
+    <h2>📖 our story</h2>
+    <p style="white-space:pre-line; max-width:320px; margin:auto; line-height:1.7;">
+    
+it started with simple conversations.
+random chats. small laughs.
+and somehow, you became someone I’m really grateful for.
+
+    </p>
+    <button onclick="next(4)">Next</button>
+</div>
+
+<div <div class="section" id="slide5">
+   <h2>our memories 🤍</h2>
+
+   <div class="foto-container">
+      <img src="https://lh3.googleusercontent.com/d/1l9zY3EmY9mNj7ZpJaRw09VpRKpX61UVA">
+      <img src="https://lh3.googleusercontent.com/d/1svhsAJRrg06CHQmRZ61foY4tst3LdD1q">
+      <img src="https://lh3.googleusercontent.com/d/1jTW0AcvkXwRRus0pJyzf1RB74Mbdashu">
+      <img src="https://lh3.googleusercontent.com/d/1kNr2Zy7Ofje6_Yy8cJ8Yg2dVBrExMGKW">
+      <img src="https://lh3.googleusercontent.com/d/1LRZQSUIrCu25KQTnFC2m_W8bMIu1hT75">
+    </div>
+
+    <button onclick="next(5)">Next</button>
+</div>
+
+<div class="section" id="slide6">
+    <h2>🌹 for this year</h2>
+    <p style="white-space:pre-line; max-width:320px; margin:auto; line-height:1.7;">
+    
+i hope you eventually live the life you want to live, dan be kind to yourself ya.
+i hope you see yourself the way i see you.
+
+    </p>
+    <button onclick="next(6)">Next</button>
+</div>
+
+<div class="section" id="slide7">
+<h2>check this song 🎵</h2>
+<p>this song is for you 😝</p>
+
+<a href="https://music.apple.com/id/album/jatuh-hati/1509860977?i=1509861122&l=id"
+   target="_blank"
+   style="
+      display:inline-block;
+      padding:12px 24px;
+      background:#d8cfc4;
+      color:#4a4a4a;
+      text-decoration:none;
+      border-radius:30px;
+      margin-top:20px;">
+   dengerin yah lagunya 🫰🏻
+</a>
+    <button onclick="next(7)">Next</button>
+</div>
+
+<div class="section" id="slide8">
+    <h2>always🫂</h2>
+    <p style="white-space:e-line; max-width:320px; margin:auto; line-height:1.7; font-weight:300;">
+    
+aku sayang kamu hari ini, besok, lusa, dan seterusnya
+i love u 300000000%
+
+    </p>
+    <h2 class="ending">✨ the end ✨</h2>
+<p class="ending-text">thank you for being a peaceful place for my heart</p>
+</div>
+
+<script>
+function next(current){
+    document.getElementById("slide"+current).classList.remove("active");
+    document.getElementById("slide"+(current+1)).classList.add("active");
+}
+</script>
+
+</body>
+</html>
